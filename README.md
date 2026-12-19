@@ -12,7 +12,9 @@ A state's amount is tax paid by taxpayers registered in that state. It is not th
 - **MonthCard** is horizontal. SUMIF fills each month.
 - **Dashboard** uses HLOOKUP to read the month typed in cell B3.
 
-`sql/gst.sql` is the same cut. The live page reads `public/mis.json`.
+`sql/gst.sql` is the same cut. The live page reads `public/mis.json` and `public/detail.json`.
+
+The published total follows the GSTN TOTAL column. In 2024-25 that column includes cess. From 2025-26 the workbook has no cess column.
 
 ## Source files
 
@@ -22,4 +24,4 @@ A state's amount is tax paid by taxpayers registered in that state. It is not th
 
 Download page: https://www.gst.gov.in/download/gststatistics
 
-Cess is in the 2024-25 file and is left out of the totals so the later years stay comparable.
+The 2024-25 TOTAL column includes cess. Later workbooks publish CGST, SGST, and IGST only.
